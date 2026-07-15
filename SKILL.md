@@ -1,7 +1,7 @@
 ---
 name: seo-content-writer
 description: >
-  Full AI-assisted workflow for long-form SEO content (2,000+ words). Covers JTBD strategy, E-E-A-T quality standards,
+  Full AI-assisted workflow for long-form SEO content (800 words). Covers JTBD strategy, E-E-A-T quality standards,
   and 5 production phases: research, outline, draft, editing, and SEO/publishing. Built for B2B marketing agency context.
   Use when: user wants to write or optimize an SEO article, mentions "SEO content", "blog post", "GTM article",
   "long-form content", or asks to create content with keyword strategy.
